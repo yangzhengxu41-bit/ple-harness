@@ -1,0 +1,2 @@
+openai>=1.50
+websockets>=13.0
